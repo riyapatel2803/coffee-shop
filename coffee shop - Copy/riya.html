@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Website</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <!-- Swiper CSS for slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="riya.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <a href="#" class="nav-logo"><h2 class="logo-text">☕ Coffee</h2></a>
+      <button id="menu-close-button" class="fas fa-times"></button>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link" >Menu</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-section" id="home">
+      <div class="section-content">
+        <div class="hero-details">
+          <h2 class="title">  <br> Best Coffee</h2>
+          <h3 class="subtitle"><br> <br> Make your day great with our special coffee!</h3>
+          <p class="description"><br>Welcome to our coffee paradise. Enjoy a sip of happiness!</p>
+          
+          <p class="description"><br>From handpicked beans to handcrafted brews, we pour love into every cup. Discover rich aromas, cozy vibes, and the joy of real coffee moments.</p>
+    
+          <div class="buttons">  
+            <a href="#menu" class="button order-now">Order Now</a>
+            <a href="#contact" class="button contact-us">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="coffee-hero.png" alt="Coffee Cup" class="hero-image"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="section-content">
+        <div class="about-image-wrapper"><br><br>   
+          <img src= "about-image.jpg" alt="About" class="about-image"/>
+        </div>
+        <div class="about-details">
+          <h2 class="section-title">About Us</h2>
+          <p class="text">
+            At Coffee House, we serve the best coffee in town with a cozy and inviting atmosphere. Our beans are carefully sourced and expertly brewed by passionate baristas. Come for the coffee, stay for the vibe!
+          </p>
+
+          <p class="text highlight">
+        We also offer delicious pastries, free Wi-Fi, and a relaxing space to work or catch up with friends.
+        Our team is dedicated to providing you with a warm and welcoming experience every time you visit.
+      </p>
+
+      <div class="choose-details">
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="text">
+        We believe in brewing perfection. From rich beans to warm hospitality, every detail matters. 
+        Discover what makes our coffee shop the most loved in town.
+      </p>
+      <ul class="choose-points">
+        <li><i class="fas fa-check-circle"></i> Handpicked premium coffee beans</li>
+        <li><i class="fas fa-check-circle"></i> Friendly and cozy atmosphere</li>
+        <li><i class="fas fa-check-circle"></i> Freshly brewed, always</li>
+      </ul>
+    </div>
+          <div class="social-link-list">
+            <a href="https://www.facebook.com/" target="_blank" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU (3 columns per row, responsive, same as video) -->
+    <section class="menu-section" id="menu">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="menu-list">
+        <div class="menu-item"><br>
+          <img src="hot-beverages.png" class="menu-img" alt="Hot Beverages"/>
+          <div class="menu-details">
+            <h3 class="name">  Hot Beverages</h3>
+            <p class="text">Wide range of steaming hot coffee and specialties to warm you up.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="cold-beverages.png" class="menu-img" alt="Cold Beverages"/>
+          <div class="menu-details">
+            <h3 class="name">Cold Beverages</h3>
+            <p class="text">Creamy and frothy cold coffee, frappes and more to beat the heat!</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="refreshment.png" class="menu-img" alt="Refreshments"/>
+          <div class="menu-details">
+            <h3 class="name">Refreshment</h3>
+            <p class="text">Fruit and icy refreshing drink options for a healthy feel.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="burger-frenchfries.png" class="menu-img" alt="Fast Food"/>
+          <div class="menu-details">
+            <h3 class="name"><br> Fast Food</h3>
+            <p class="text">Juicy burgers, fries & drinks for a tasty snack time treat.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="desserts.png" class="menu-img" alt="Dessert"/>
+          <div class="menu-details">
+            <h3 class="name">Dessert</h3>
+            <p class="text">Sweet ice-cream and cakes to finish off your meal.</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="pastries.png" class="menu-img" alt="Pastries"/>
+          <div class="menu-details">
+            <h3 class="name">Pastries</h3>
+            <p class="text">Soft and fresh pastries, perfect with every coffee.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials"> 
+      <h2 class="section-title">Testimonials</h2>
+      <div class="slider-container swiper">
+        <div class="swiper-wrapper">
+          <div class="testimonial swiper-slide">
+            <img src="user-1.jpg" alt="User 1"/>
+            <h3 class="name">Sarah Johnson</h3>
+            <span class="feedback">"Loved the French roast and the beautiful ambiance!"</span>
+          </div>
+          <div class="testimonial swiper-slide">
+            <img src="user-2.jpg" alt="User 2"/>
+            <h3 class="name">Mark Evans</h3>
+            <span class="feedback">"All-time best cappuccino. Staff is super friendly."</span>
+          </div>
+          <div class="testimonial swiper-slide">
+            <img src="user-3.jpg" alt="User 3"/>
+            <h3 class="name">riya</h3>
+            <span class="feedback">"My go-to spot for cold brew and pastries!"</span>
+          </div>
+          <div class="testimonial swiper-slide">
+            <img src="user-4.webp" alt="User 4"/>
+            <h3 class="name">sara</h3>
+            <span class="feedback">"My go-to spot for cold brew and pastries!"</span>
+          </div>
+             <div class="testimonial swiper-slide">
+            <img src="user-5.avif" alt="User 5"/>
+            <h3 class="name">stifan</h3>
+            <span class="feedback">"My go-to spot for cold brew and pastries!"</span>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <h2 class="section-title" >Gallery</h2>
+      <div style="display: flex; justify-content: center;">
+      <ul class="gallery-list">
+        <li class="gallery-item"><img src="gallery-1.jpg" alt="Gallery Item 1"/></li>
+        <li class="gallery-item"><img src="gallery-2.webp" alt="Gallery Item 2"/></li>
+        <li class="gallery-item"><img src="gallery-3.jpg" alt="Gallery Item 3"/></li>
+        <li class="gallery-item"><img src="gallery-4.jpg" alt="Gallery Item 4"/></li>
+        <li class="gallery-item"><img src="gallery-5.jpg" alt="Gallery Item 5"/></li>
+        <li class="gallery-item"><img src="gallery-6.jpg" alt="Gallery Item 6"/></li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT
+    <section class="contact-section" id="contact">
+      <h2 class="section-title">Contact Us</h2>96 placeholder="You>
+      <form class="contact-form" autocomplete="off" 623>
+        <input type="text" placeholder="Your Name" required 264>
+        <input type="email" placeholder="Your Email" required 51>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="button">Send Message</button>
+      </form>
+    </section>
+  </main> -->
+
+  <section class="contact-section" id="contact">
+  <div class="contact-container">
+    
+    <!-- Left Side Info -->
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <!-- // 96623 26451 -->
+      <p><strong>Address:</strong> 123 Coffee Street, Ahmedabad, India</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p> 
+      <p><strong>Email:</strong> info@coffee.com</p>
+      <p><strong>Website:</strong> <a href="https://www.coffee.com" target="_blank">www.coffee.com</a></p>
+      <p>We’re open every day from 8 AM to 10 PM. Drop by for a cup or send us a message!</p>
+    </div>
+
+    <!-- Right Side Form -->
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+</section>gnbj k,9rtyu9o7kioi959kb, 
+<!-- 523750 -->
+ <!-- //227552 -->
+
+
+  <!-- Swiper JS (for testimonials slider) -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="riya.js"></script>
+</body>
+</html>
